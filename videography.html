@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videography | Director Tuma</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 30px 6%;
+        }
+
+        header {
+            text-align: center;
+            padding: 35px 0;
+        }
+
+        header h1 {
+            font-size: 35px;
+            letter-spacing: 4px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-top: 12px;
+        }
+
+        .videos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        .video-card {
+            background: #151515;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: none;
+            border-radius: 7px;
+        }
+
+        .video-card h3 {
+            margin-top: 15px;
+            letter-spacing: 2px;
+        }
+
+        .back {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            border: 1px solid white;
+            padding: 12px 25px;
+            margin-top: 25px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: white;
+            color: black;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            margin-top: 60px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>VIDEOGRAPHY</h1>
+        <p>Visual Stories Through The Lens | Director Tuma</p>
+    </header>
+
+    <section class="videos">
+
+        <div class="video-card">
+            <iframe
+                src="https://www.youtube.com/embed/s-zqs3D4l08"
+                title="Director Tuma Video 1"
+                allowfullscreen>
+            </iframe>
+            <h3>VIDEO 01</h3>
+        </div>
+
+        <div class="video-card">
+            <iframe
+                src="https://www.youtube.com/embed/oX1iJDS-dvc"
+                title="Director Tuma Video 2"
+                allowfullscreen>
+            </iframe>
+            <h3>VIDEO 02</h3>
+        </div>
+
+    </section>
+
+    <center>
+        <a href="index.html" class="back">← BACK TO HOME</a>
+    </center>
+
+    <footer>
+        © 2026 DIRECTOR TUMA. ALL RIGHTS RESERVED.
+    </footer>
+
+</body>
+</html>

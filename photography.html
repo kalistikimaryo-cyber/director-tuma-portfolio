@@ -1,1 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Photography | Director Tuma</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+
+        header h1 {
+            letter-spacing: 4px;
+            font-size: 28px;
+        }
+
+        header p {
+            color: #aaa;
+            margin-top: 10px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 20px;
+            color: white;
+            text-decoration: none;
+            border: 1px solid white;
+            padding: 10px 20px;
+        }
+
+        .back:hover {
+            background: white;
+            color: black;
+        }
+
+        .container {
+            padding: 40px 6%;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.04);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888;
+        }
+
+        @media(max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery img {
+                height: 200px;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>PHOTOGRAPHY</h1>
+    <p>Capturing Moments, Creating Memories.</p>
+
+    <a href="index.html" class="back">← BACK TO HOME</a>
+</header>
+
+<div class="container">
+
+    <div class="gallery">
+
+        <a href="images/potrait.JPG">
+            <img src="images/potrait.JPG" alt="Photography 1">
+        </a>
+
+        <a href="images/POTRAIT%20(1).jpg">
+            <img src="images/POTRAIT%20(1).jpg" alt="Photography 2">
+        </a>
+
+        <a href="images/POTRAIT%20(2).jpg">
+            <img src="images/POTRAIT%20(2).jpg" alt="Photography 3">
+        </a>
+
+        <a href="images/POTRAIT%20(3).jpg">
+            <img src="images/POTRAIT%20(3).jpg" alt="Photography 4">
+        </a>
+
+        <a href="images/POTRAIT%20(4).jpg">
+            <img src="images/POTRAIT%20(4).jpg" alt="Photography 5">
+        </a>
+
+        <a href="images/POTRAIT%20(5).jpg">
+            <img src="images/POTRAIT%20(5).jpg" alt="Photography 6">
+        </a>
+
+        <a href="images/POTRAIT%20(6).jpg">
+            <img src="images/POTRAIT%20(6).jpg" alt="Photography 7">
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 DIRECTOR TUMA. All Rights Reserved.
+</footer>
+
+</body>
+</html>

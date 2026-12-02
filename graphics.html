@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Graphic Design | Director Tuma</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #333;
+        }
+
+        header h2 {
+            letter-spacing: 3px;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            border: 1px solid white;
+            padding: 10px 20px;
+            font-size: 13px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px 50px;
+        }
+
+        .hero p {
+            color: #999;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            letter-spacing: 5px;
+        }
+
+        .hero span {
+            color: #888;
+        }
+
+        .gallery {
+            padding: 40px 8% 80px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+            opacity: 0.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            border-top: 1px solid #333;
+            color: #888;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        @media(max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+                padding: 25px 5%;
+            }
+
+            .gallery img {
+                height: 220px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>DIRECTOR TUMA</h2>
+    <a href="index.html">BACK TO HOME</a>
+</header>
+
+<section class="hero">
+    <p>MY CREATIVE PORTFOLIO</p>
+    <h1>GRAPHIC <span>DESIGN</span></h1>
+    <p>CREATIVITY BEYOND IMAGINATION.</p>
+</section>
+
+<section class="gallery">
+
+   <section class="gallery">
+
+    <img src="images/design%20(1).jpg" alt="Graphic Design 1">
+
+    <img src="images/design%20(2).jpg" alt="Graphic Design 2">
+
+    <img src="images/design%20(3).jpg" alt="Graphic Design 3">
+
+    <img src="images/design%20(4).jpg" alt="Graphic Design 4">
+
+    <img src="images/design%20(5).jpg" alt="Graphic Design 5">
+
+    <img src="images/design%20(6).jpg" alt="Graphic Design 6">
+
+    <img src="images/design%20(7).jpg" alt="Graphic Design 7">
+
+    <img src="images/design%20(8).jpg" alt="Graphic Design 8">
+
+    <img src="images/design%20(9).png" alt="Graphic Design 9">
+
+</section>
+</section>
+
+<footer>
+    © 2026 DIRECTOR TUMA. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
